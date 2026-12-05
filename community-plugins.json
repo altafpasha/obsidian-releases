@@ -78748,5 +78748,12 @@
     "author": "theofalso",
     "description": "Place draggable, resizable pastel sticky notes anchored directly inside your notes, with an optional float-on-screen mode. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "theocerveralede/obsidian-stickytop-notes"
+  },
+  {
+    "id": "synora",
+    "name": "Synora",
+    "author": "Altaf Pasha",
+    "description": "Self-hosted vault synchronization across desktop and mobile with QR pairing, offline queue, conflict preservation, and optional end-to-end encryption.",
+    "repo": "altafpasha/synora"
   }
 ]
